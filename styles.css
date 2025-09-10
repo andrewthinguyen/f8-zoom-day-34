@@ -1,0 +1,50 @@
+/* nền + font */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f3f4f6;
+  color: #0f172a;
+}
+
+/* khung lưới */
+.container {
+  width: min(960px, 92vw);
+  margin: 60px auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* mỗi link là 1 card */
+.container a {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 700;
+  padding: 16px 18px;
+  background: #fff;
+  border: 1px solid #eef2f7;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+/* hover/active/focus */
+.container a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.1);
+  border-color: #e5eaf1;
+}
+.container a:active {
+  transform: translateY(-1px);
+}
+.container a:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}

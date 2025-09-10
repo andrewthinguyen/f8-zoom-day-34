@@ -1,0 +1,117 @@
+/* nền + font */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f3f4f6;
+  color: #0f172a;
+}
+
+/* căn giữa nội dung */
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  padding: 24px;
+  gap: 30px;
+}
+
+/* thẻ chính */
+.card {
+  width: min(520px, 92vw);
+  background: #fff;
+  border: 1px solid #eef2f7;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+  padding: 16px;
+}
+
+/* thanh điều khiển */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.controls select,
+.controls button {
+  padding: 10px 12px;
+  border: 1px solid #dbe3f0;
+  border-radius: 10px;
+  background: #f8fafc;
+  font-weight: 600;
+  cursor: pointer;
+}
+.controls button {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: #fff;
+}
+.controls button:hover {
+  filter: brightness(1.03);
+}
+
+/* thông tin thành phố */
+.city {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.city .icon {
+  font-size: 24px;
+}
+.city .name {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+/* số liệu */
+.stats {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: grid;
+  row-gap: 8px;
+}
+.stats li {
+  padding: 10px 12px;
+  border: 1px solid #eef2f7;
+  border-radius: 10px;
+  background: #fafafa;
+}
+.stats strong {
+  font-weight: 800;
+}
+/* ========== Về trang chủ ========== */
+.back-to-home {
+  margin-top: 8px;
+}
+
+.back-to-home h1 {
+  font-size: 18px;
+  color: var(--primary-700);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.15s ease, color 0.2s ease;
+}
+.back-to-home h1::after {
+  content: "→";
+  font-size: 20px;
+  transform: translateX(0);
+  transition: transform 0.15s ease;
+}
+.back-to-home h1:hover {
+  color: var(--primary-800);
+  transform: translateY(-1px);
+}
+.back-to-home h1:hover::after {
+  transform: translateX(2px);
+}
